@@ -1,0 +1,121 @@
+id,title,genres,director,cast,overview
+101,Inception,"Sci-Fi, Action",Christopher Nolan,"Leonardo DiCaprio, Elliot Page",A skilled thief who enters dreams to steal secrets is hired to plant an idea inside the mind of a business heir.
+102,Interstellar,"Sci-Fi, Drama",Christopher Nolan,"Matthew McConaughey, Anne Hathaway","As Earth becomes unlivable, a team of astronauts travels through a wormhole to find a new home for humanity."
+103,The Matrix,"Sci-Fi, Action","Lana Wachowski, Lilly Wachowski","Keanu Reeves, Carrie-Anne Moss",A computer hacker discovers that reality is a simulation controlled by machines and joins a rebellion to free humankind.
+104,Shutter Island,"Thriller, Mystery",Martin Scorsese,"Leonardo DiCaprio, Mark Ruffalo",A federal marshal investigates the disappearance of a patient from a psychiatric hospital on a remote island.
+105,Paprika,"Animation, Sci-Fi",Satoshi Kon,"Megumi Hayashibara, Toru Furuya","When a device that lets therapists enter patient dreams is stolen, dreams and reality begin to merge."
+106,Memento,"Mystery, Thriller",Christopher Nolan,"Guy Pearce, Carrie-Anne Moss",A man who cannot form new memories uses photographs and tattoos to hunt the person who attacked his wife.
+107,The Prestige,"Drama, Mystery",Christopher Nolan,"Christian Bale, Hugh Jackman","Two rival magicians in Victorian London become obsessed with creating the ultimate illusion, whatever the cost."
+108,Ex Machina,"Sci-Fi, Thriller",Alex Garland,"Alicia Vikander, Domhnall Gleeson",A young programmer is invited to test whether an intelligent humanoid robot has genuine consciousness.
+109,Blade Runner 2049,"Sci-Fi, Mystery",Denis Villeneuve,"Ryan Gosling, Harrison Ford",A police officer who hunts artificial humans uncovers a buried secret and searches for a former detective who vanished.
+110,Arrival,"Sci-Fi, Drama",Denis Villeneuve,"Amy Adams, Jeremy Renner",A linguist is recruited to communicate with aliens after mysterious spacecraft land around the world.
+111,Blade Runner,"Sci-Fi, Thriller",Ridley Scott,"Harrison Ford, Rutger Hauer","In a dark future city, a detective must track down rebellious artificial humans who want a longer life."
+112,Alien,"Horror, Sci-Fi",Ridley Scott,"Sigourney Weaver, Tom Skerritt",The crew of a commercial spaceship is hunted by a deadly creature after answering a distress signal.
+113,Aliens,"Action, Sci-Fi",James Cameron,"Sigourney Weaver, Michael Biehn",A survivor returns with armed marines to a distant colony that has been overrun by deadly creatures.
+114,The Martian,"Sci-Fi, Adventure",Ridley Scott,"Matt Damon, Jessica Chastain",An astronaut stranded alone on Mars uses science to survive while his team plans a rescue mission.
+115,Gravity,"Sci-Fi, Thriller",Alfonso Cuaron,"Sandra Bullock, George Clooney","After debris destroys their shuttle, an engineer drifts in orbit and struggles to return to Earth alive."
+116,2001: A Space Odyssey,"Sci-Fi, Adventure",Stanley Kubrick,"Keir Dullea, Gary Lockwood",A space mission to Jupiter turns dangerous when the ship's intelligent computer begins to act against the crew.
+117,Moon,"Sci-Fi, Drama",Duncan Jones,"Sam Rockwell, Kevin Spacey",A lonely worker at a lunar mining base makes a disturbing discovery about his own identity.
+118,Sunshine,"Sci-Fi, Thriller",Danny Boyle,"Cillian Murphy, Chris Evans",A crew of astronauts carries a giant bomb into space to reignite the dying sun and save Earth.
+119,Contact,"Sci-Fi, Drama",Robert Zemeckis,"Jodie Foster, Matthew McConaughey",A scientist detects a radio message from another star and fights to be the one who meets its senders.
+120,Apollo 13,"Drama, Adventure",Ron Howard,"Tom Hanks, Kevin Bacon","After an explosion cripples their spacecraft, three astronauts and mission control fight to bring them home."
+121,The Terminator,"Action, Sci-Fi",James Cameron,"Arnold Schwarzenegger, Linda Hamilton",A machine assassin travels back in time to kill a woman whose future son will lead the human resistance.
+122,Terminator 2: Judgment Day,"Action, Sci-Fi",James Cameron,"Arnold Schwarzenegger, Linda Hamilton",A reprogrammed machine protects a boy from an advanced killer sent from the future.
+123,Her,"Romance, Sci-Fi",Spike Jonze,"Joaquin Phoenix, Scarlett Johansson",A lonely writer falls in love with an artificial intelligence operating system that keeps evolving.
+124,A.I. Artificial Intelligence,"Sci-Fi, Drama",Steven Spielberg,"Haley Joel Osment, Jude Law",A robot child programmed to love sets out on a journey to become real and win back his mother.
+125,"I, Robot","Action, Sci-Fi",Alex Proyas,"Will Smith, Bridget Moynahan",A detective who distrusts robots investigates a death that suggests machines may be turning against people.
+126,Minority Report,"Sci-Fi, Thriller",Steven Spielberg,"Tom Cruise, Colin Farrell","In a future where police arrest murderers before they act, the head officer is accused of a crime he has not committed."
+127,Total Recall,"Action, Sci-Fi",Paul Verhoeven,"Arnold Schwarzenegger, Sharon Stone",A construction worker who buys artificial memories of Mars begins to doubt who he really is.
+128,Dark City,"Sci-Fi, Mystery",Alex Proyas,"Rufus Sewell, Jennifer Connelly",A man with no memory finds that strange beings reshape his city and its residents' identities every night.
+129,Eternal Sunshine of the Spotless Mind,"Romance, Drama",Michel Gondry,"Jim Carrey, Kate Winslet","After a painful breakup, a couple undergoes a procedure to erase each other from their memories."
+130,Source Code,"Sci-Fi, Thriller",Duncan Jones,"Jake Gyllenhaal, Michelle Monaghan",A soldier repeatedly relives the last minutes of a train passenger to identify the person who planted a bomb.
+131,Edge of Tomorrow,"Action, Sci-Fi",Doug Liman,"Tom Cruise, Emily Blunt",A soldier fighting an alien invasion is trapped in a time loop and relives the same deadly battle.
+132,Looper,"Action, Sci-Fi",Rian Johnson,"Joseph Gordon-Levitt, Bruce Willis",A hired killer who executes targets sent from the future discovers that his next victim is his older self.
+133,Back to the Future,"Adventure, Comedy",Robert Zemeckis,"Michael J. Fox, Christopher Lloyd",A teenager travels to the past in a time machine and must make sure his parents fall in love.
+134,Predestination,"Sci-Fi, Mystery","Michael Spierig, Peter Spierig","Ethan Hawke, Sarah Snook",A time-traveling agent on a final assignment pursues a criminal who has always escaped him.
+135,Donnie Darko,"Drama, Mystery",Richard Kelly,"Jake Gyllenhaal, Jena Malone",A troubled teenager has visions of a figure in a rabbit costume who warns him that the world will end.
+136,Mad Max: Fury Road,"Action, Adventure",George Miller,"Tom Hardy, Charlize Theron","In a desert wasteland, a drifter and a rebel warrior flee a tyrant who is chasing them with his army."
+137,Children of Men,"Sci-Fi, Drama",Alfonso Cuaron,"Clive Owen, Julianne Moore","In a world where humans can no longer have babies, a man must protect a pregnant woman."
+138,WALL-E,"Animation, Sci-Fi",Andrew Stanton,"Ben Burtt, Elissa Knight",A small robot left to clean an abandoned Earth falls in love and follows his companion into space.
+139,Dune,"Sci-Fi, Adventure",Denis Villeneuve,"Timothee Chalamet, Zendaya",The heir of a noble family must survive on a hostile desert planet that produces the most valuable substance in the universe.
+140,Star Wars: A New Hope,"Sci-Fi, Adventure",George Lucas,"Mark Hamill, Carrie Fisher",A farm boy joins a rebellion to rescue a princess and destroy a space station able to destroy planets.
+141,Avatar,"Sci-Fi, Adventure",James Cameron,"Sam Worthington, Zoe Saldana",A former marine sent to an alien moon must choose between his orders and protecting the native people.
+142,District 9,"Sci-Fi, Action",Neill Blomkamp,"Sharlto Copley, Jason Cope",A government agent exposed to alien technology finds refuge among extraterrestrials confined to a slum.
+143,E.T. the Extra-Terrestrial,"Family, Sci-Fi",Steven Spielberg,"Henry Thomas, Drew Barrymore",A lonely boy befriends a stranded alien and helps him find a way back home.
+144,Annihilation,"Sci-Fi, Horror",Alex Garland,"Natalie Portman, Oscar Isaac",A biologist joins an expedition into a mysterious zone where nature mutates and earlier teams disappeared.
+145,The Thing,"Horror, Sci-Fi",John Carpenter,"Kurt Russell, Keith David",Researchers in Antarctica face a shapeshifting alien that can perfectly imitate any of them.
+146,The Shining,"Horror, Thriller",Stanley Kubrick,"Jack Nicholson, Shelley Duvall",A writer looking after an isolated hotel during winter slowly loses his sanity and threatens his family.
+147,Get Out,"Horror, Thriller",Jordan Peele,"Daniel Kaluuya, Allison Williams",A young man visiting his girlfriend's family uncovers a terrifying secret behind their friendly welcome.
+148,Hereditary,"Horror, Drama",Ari Aster,"Toni Collette, Alex Wolff","After a grandmother dies, her family is haunted by disturbing events and dark inherited secrets."
+149,The Sixth Sense,"Mystery, Thriller",M. Night Shyamalan,"Bruce Willis, Haley Joel Osment",A child psychologist tries to help a frightened boy who says he can see dead people.
+150,The Others,"Horror, Mystery",Alejandro Amenabar,"Nicole Kidman, Fionnula Flanagan",A mother living in a dark mansion with her sensitive children becomes convinced that the house is haunted.
+151,A Quiet Place,"Horror, Thriller",John Krasinski,"Emily Blunt, John Krasinski",A family must live in silence to avoid creatures that hunt by sound.
+152,Jaws,"Thriller, Adventure",Steven Spielberg,"Roy Scheider, Richard Dreyfuss","A police chief, a scientist and a fisherman hunt a giant shark that terrorizes a beach town."
+153,Jurassic Park,"Adventure, Sci-Fi",Steven Spielberg,"Sam Neill, Laura Dern",Visitors to a theme park with cloned dinosaurs must escape when the security systems fail.
+154,Se7en,"Crime, Thriller",David Fincher,"Brad Pitt, Morgan Freeman",Two detectives hunt a serial killer whose murders are inspired by the seven deadly sins.
+155,Zodiac,"Crime, Mystery",David Fincher,"Jake Gyllenhaal, Robert Downey Jr.",A cartoonist and investigators become obsessed with identifying a serial killer who sends coded letters.
+156,Gone Girl,"Thriller, Mystery",David Fincher,"Ben Affleck, Rosamund Pike","When a woman disappears, her husband becomes the main suspect as secrets of their marriage emerge."
+157,Fight Club,"Drama, Thriller",David Fincher,"Brad Pitt, Edward Norton",A frustrated office worker with insomnia forms an underground fighting group with a charismatic stranger.
+158,The Silence of the Lambs,"Crime, Thriller",Jonathan Demme,"Jodie Foster, Anthony Hopkins",A young trainee agent seeks help from an imprisoned killer to catch another serial murderer.
+159,Prisoners,"Crime, Thriller",Denis Villeneuve,"Hugh Jackman, Jake Gyllenhaal","When his daughter goes missing, a desperate father takes justice into his own hands while a detective follows the clues."
+160,Sicario,"Crime, Action",Denis Villeneuve,"Emily Blunt, Benicio del Toro",An idealistic agent joins a secret task force fighting a drug cartel near the border.
+161,Chinatown,"Crime, Mystery",Roman Polanski,"Jack Nicholson, Faye Dunaway",A private detective hired for a simple case uncovers corruption and murder surrounding the city's water supply.
+162,Pulp Fiction,"Crime, Drama",Quentin Tarantino,"John Travolta, Samuel L. Jackson","The lives of two hitmen, a boxer and a pair of robbers intertwine in violent stories."
+163,Reservoir Dogs,"Crime, Thriller",Quentin Tarantino,"Harvey Keitel, Tim Roth","After a jewelry robbery goes wrong, the surviving criminals suspect that one of them is a police informant."
+164,The Godfather,"Crime, Drama",Francis Ford Coppola,"Marlon Brando, Al Pacino",The reluctant youngest son of a mafia boss gradually takes control of the family criminal empire.
+165,Goodfellas,"Crime, Drama",Martin Scorsese,"Ray Liotta, Robert De Niro",A young man rises through the ranks of the mob and faces the consequences of a life of crime.
+166,The Departed,"Crime, Thriller",Martin Scorsese,"Leonardo DiCaprio, Matt Damon",An undercover officer and a criminal mole inside the police race to discover each other's identity.
+167,Heat,"Crime, Action",Michael Mann,"Al Pacino, Robert De Niro",A determined detective pursues a professional crew of robbers planning one last big heist.
+168,Ocean's Eleven,"Crime, Comedy",Steven Soderbergh,"George Clooney, Brad Pitt",A charming thief assembles a team of specialists to rob three casinos in a single night.
+169,The Dark Knight,"Action, Crime",Christopher Nolan,"Christian Bale, Heath Ledger",A masked hero confronts a chaotic criminal who pushes the city and its defenders to their moral limits.
+170,John Wick,"Action, Thriller",Chad Stahelski,"Keanu Reeves, Michael Nyqvist",A retired assassin returns to the criminal underworld to take revenge on the men who attacked him and killed his dog.
+171,Die Hard,"Action, Thriller",John McTiernan,"Bruce Willis, Alan Rickman",A police officer must save hostages when armed robbers take over a skyscraper during a holiday party.
+172,The Bourne Identity,"Action, Mystery",Doug Liman,"Matt Damon, Franka Potente",A man with amnesia and dangerous combat skills tries to learn who he is while assassins hunt him.
+173,Gladiator,"Action, Drama",Ridley Scott,"Russell Crowe, Joaquin Phoenix",A betrayed Roman general becomes a gladiator and seeks revenge on the emperor who murdered his family.
+174,Braveheart,"Drama, Action",Mel Gibson,"Mel Gibson, Sophie Marceau",A Scottish rebel leads his people in a war for freedom against English rule.
+175,Saving Private Ryan,"War, Drama",Steven Spielberg,"Tom Hanks, Matt Damon","During the Second World War, a squad of soldiers crosses enemy territory to bring one paratrooper home."
+176,Dunkirk,"War, Thriller",Christopher Nolan,"Fionn Whitehead, Tom Hardy",Soldiers trapped on a beach by enemy forces await evacuation by sea and air.
+177,1917,"War, Drama",Sam Mendes,"George MacKay, Dean-Charles Chapman",Two young soldiers must cross enemy lines to deliver a message that can stop a deadly attack.
+178,Schindler's List,"Drama, War",Steven Spielberg,"Liam Neeson, Ralph Fiennes",A German businessman saves more than a thousand Jewish workers from death during the Holocaust.
+179,The Pianist,"Drama, War",Roman Polanski,"Adrien Brody, Thomas Kretschmann",A Jewish musician struggles to survive in occupied Warsaw during the Second World War.
+180,Forrest Gump,"Drama, Romance",Robert Zemeckis,"Tom Hanks, Robin Wright",A kind man with a simple outlook witnesses decades of history while holding on to his childhood love.
+181,The Shawshank Redemption,"Drama, Crime",Frank Darabont,"Tim Robbins, Morgan Freeman",A banker wrongly imprisoned for murder builds a lasting friendship and keeps hope alive for years.
+182,The Green Mile,"Drama, Fantasy",Frank Darabont,"Tom Hanks, Michael Clarke Duncan",A prison guard discovers that a gentle man on death row has a miraculous power to heal.
+183,Good Will Hunting,"Drama, Romance",Gus Van Sant,"Matt Damon, Robin Williams",A janitor with a gift for mathematics confronts his past with the help of a caring therapist.
+184,A Beautiful Mind,"Drama, Romance",Ron Howard,"Russell Crowe, Jennifer Connelly",A brilliant mathematician struggles to separate reality from delusion as he rebuilds his life and career.
+185,The Imitation Game,"Drama, Thriller",Morten Tyldum,"Benedict Cumberbatch, Keira Knightley",A mathematician leads a secret team that tries to break the enemy code during the Second World War.
+186,The Social Network,Drama,David Fincher,"Jesse Eisenberg, Andrew Garfield","A college programmer creates a social media website that brings him fortune, lawsuits and broken friendships."
+187,Whiplash,"Drama, Music",Damien Chazelle,"Miles Teller, J.K. Simmons",An ambitious young drummer is pushed to his limits by an abusive music teacher.
+188,La La Land,"Romance, Music",Damien Chazelle,"Ryan Gosling, Emma Stone",A jazz pianist and an aspiring actress fall in love while chasing their dreams in Los Angeles.
+189,Titanic,"Romance, Drama",James Cameron,"Leonardo DiCaprio, Kate Winslet",A poor artist and a wealthy young woman fall in love aboard a doomed ocean liner.
+190,The Notebook,"Romance, Drama",Nick Cassavetes,"Ryan Gosling, Rachel McAdams",An elderly man reads the story of a passionate summer romance separated by family and social class.
+191,Pride & Prejudice,"Romance, Drama",Joe Wright,"Keira Knightley, Matthew Macfadyen",A spirited young woman and a proud gentleman must overcome their first impressions to find love.
+192,Before Sunrise,"Romance, Drama",Richard Linklater,"Ethan Hawke, Julie Delpy",Two young travelers meet on a train and spend one night walking and talking in Vienna.
+193,Amelie,"Romance, Comedy",Jean-Pierre Jeunet,"Audrey Tautou, Mathieu Kassovitz",A shy waitress in Paris secretly improves the lives of others while searching for her own happiness.
+194,The Truman Show,"Comedy, Drama",Peter Weir,"Jim Carrey, Ed Harris",A cheerful man slowly realizes that his whole life is a television show and everyone around him is acting.
+195,Groundhog Day,"Comedy, Romance",Harold Ramis,"Bill Murray, Andie MacDowell",A grumpy weatherman is forced to relive the same day until he changes the way he treats others.
+196,The Grand Budapest Hotel,"Comedy, Adventure",Wes Anderson,"Ralph Fiennes, Tony Revolori",A hotel concierge and his young apprentice become involved in a stolen painting and a family fortune.
+197,Superbad,Comedy,Greg Mottola,"Jonah Hill, Michael Cera",Two high school friends try to enjoy one wild night before college separates them.
+198,The Hangover,Comedy,Todd Phillips,"Bradley Cooper, Ed Helms","After a bachelor party they cannot remember, three friends search Las Vegas for the missing groom."
+199,Toy Story,"Animation, Family",John Lasseter,"Tom Hanks, Tim Allen",A cowboy toy feels threatened by a new space ranger figure until both must work together to return home.
+200,Finding Nemo,"Animation, Family",Andrew Stanton,"Albert Brooks, Ellen DeGeneres",A worried fish crosses the ocean to rescue his captured son.
+201,Up,"Animation, Adventure",Pete Docter,"Ed Asner, Jordan Nagai",An elderly widower ties balloons to his house and flies to South America with an unexpected young companion.
+202,Coco,"Animation, Family",Lee Unkrich,"Anthony Gonzalez, Gael Garcia Bernal",A boy who dreams of being a musician travels to the Land of the Dead to discover his family history.
+203,Inside Out,"Animation, Family",Pete Docter,"Amy Poehler, Phyllis Smith",The emotions inside a young girl's mind struggle to guide her after her family moves to a new city.
+204,Spirited Away,"Animation, Fantasy",Hayao Miyazaki,"Rumi Hiiragi, Miyu Irino",A girl trapped in a world of spirits works in a bathhouse to save her parents.
+205,My Neighbor Totoro,"Animation, Family",Hayao Miyazaki,"Noriko Hidaka, Chika Sakamoto",Two sisters who move to the countryside befriend gentle forest spirits while their mother is ill.
+206,Your Name,"Animation, Romance",Makoto Shinkai,"Ryunosuke Kamiki, Mone Kamishiraishi",Two teenagers who mysteriously swap bodies try to find each other across distance and time.
+207,Perfect Blue,"Animation, Thriller",Satoshi Kon,"Junko Iwao, Rica Matsumoto",A pop singer turned actress loses her grip on reality while a stalker follows her.
+208,Akira,"Animation, Sci-Fi",Katsuhiro Otomo,"Mitsuo Iwata, Nozomu Sasaki","In a violent futuristic Tokyo, a biker tries to stop his friend whose psychic powers are out of control."
+209,Ghost in the Shell,"Animation, Sci-Fi",Mamoru Oshii,"Atsuko Tanaka, Akio Otsuka",A cyborg police officer hunts a mysterious hacker and questions what makes her human.
+210,The Lion King,"Animation, Family","Roger Allers, Rob Minkoff","Matthew Broderick, James Earl Jones",A young lion flees after the death of his father and later returns to reclaim his kingdom.
+211,The Lord of the Rings: The Fellowship of the Ring,"Fantasy, Adventure",Peter Jackson,"Elijah Wood, Ian McKellen",A humble hobbit and eight companions begin a quest to destroy a powerful ring before a dark lord recovers it.
+212,Harry Potter and the Sorcerer's Stone,"Fantasy, Family",Chris Columbus,"Daniel Radcliffe, Emma Watson",An orphan boy learns he is a wizard and uncovers a mystery at his school of magic.
+213,Pan's Labyrinth,"Fantasy, War",Guillermo del Toro,"Ivana Baquero, Sergi Lopez","In postwar Spain, a girl escapes a cruel reality by completing dangerous tasks given by a mysterious faun."
+214,The Illusionist,"Drama, Romance",Neil Burger,"Edward Norton, Jessica Biel",A stage magician in Vienna uses his illusions to win back the woman he loves from a crown prince.
+215,Black Swan,"Drama, Thriller",Darren Aronofsky,"Natalie Portman, Mila Kunis",A ballet dancer chasing perfection begins to lose her sense of reality as a rival appears.
+216,Mulholland Drive,"Mystery, Thriller",David Lynch,"Naomi Watts, Laura Harring",An aspiring actress helps a woman with amnesia solve the mystery of her identity in a dreamlike Hollywood.
+217,Oldboy,"Thriller, Mystery",Park Chan-wook,"Choi Min-sik, Yoo Ji-tae",A man released after fifteen years of unexplained captivity seeks the person who imprisoned him.
+218,Parasite,"Thriller, Drama",Bong Joon-ho,"Song Kang-ho, Choi Woo-shik",A poor family gradually takes jobs in a wealthy household until a hidden secret leads to violence.
+219,The Revenant,"Adventure, Drama",Alejandro G. Inarritu,"Leonardo DiCaprio, Tom Hardy",A wounded frontiersman left for dead crosses a frozen wilderness seeking revenge.
+220,Cast Away,"Adventure, Drama",Robert Zemeckis,"Tom Hanks, Helen Hunt","After a plane crash, a man must survive alone on a deserted island for years."
